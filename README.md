@@ -1,0 +1,119 @@
+# Flask Voting Application
+
+## Project Description
+
+This is a simple Flask-based voting application.
+Users can vote for candidates through URL endpoints and view the current vote count.
+The application stores votes in memory using a Python dictionary.
+It also provides a reset feature to clear all votes.
+
+---
+
+## Installation and Setup
+
+### Clone Repository
+
+```bash
+git clone <repository-url>
+cd flask-voting-app
+```
+
+### Create Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Activate Environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+Linux/Mac:
+
+```bash
+source venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run Application
+
+```bash
+python app.py
+```
+
+Application will run at:
+
+```
+http://localhost:5000
+```
+
+---
+
+## API Endpoint Reference
+
+| Endpoint | Method | Purpose | Sample Response |
+|-----------|----------|----------|----------------|
+| / | GET | Home page | Welcome to the App |
+| /health | GET | Health check | App is running |
+| /vote/<name> | GET | Add vote for candidate | JSON confirmation |
+| /results | GET | View all votes | JSON vote counts |
+| /reset | GET | Clear all votes | Reset confirmation |
+
+---
+
+## Git Workflow
+
+All development work was completed inside the dev branch.
+
+Workflow:
+
+dev → testing → merge → main
+
+Only stable and tested code was merged into the main branch.
+
+---
+
+## Version History
+
+### Version 1
+
+- Flask application created
+- Home endpoint (/)
+- Health endpoint (/health)
+
+### Version 2
+
+- Voting functionality added
+- Results endpoint added
+- Reset endpoint added
+
+---
+
+## Screenshots
+
+### Application Running
+
+Insert screenshot here:
+
+images/app-running.png
+
+### GitHub Branches
+
+Insert screenshot here:
+
+images/branches.png
+
+### Git History
+
+Insert screenshot here:
+
+images/history.png
