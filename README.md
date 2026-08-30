@@ -1,4 +1,4 @@
-# Flask Voting Application
+<img width="975" height="358" alt="image" src="https://github.com/user-attachments/assets/d4ad3b94-6600-4da4-bb87-2dc80e00216b" /># Flask Voting Application
 
 ## Project Description
 
@@ -103,17 +103,20 @@ Only stable and tested code was merged into the main branch.
 ### Application Running
 
 Insert screenshot here:
+<img width="975" height="358" alt="image" src="https://github.com/user-attachments/assets/6664ec89-567e-44a2-8037-4009a6a2df4a" />
 
 images/app-running.png
 
 ### GitHub Branches
 
 Insert screenshot here:
+<img width="1083" height="200" alt="image" src="https://github.com/user-attachments/assets/6ca532da-1535-4f73-aab2-56a41c6e3869" />
 
 images/branches.png
 
 ### Git History
 
 Insert screenshot here:
+<img width="1489" height="352" alt="image" src="https://github.com/user-attachments/assets/0879cb30-a27a-4f2b-9b45-66906c6ba42b" />
 
 images/history.png
