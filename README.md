@@ -103,7 +103,16 @@ Only stable and tested code was merged into the main branch.
 ### Application Running
 
 Insert screenshot here:
-<img width="975" height="358" alt="image" src="https://github.com/user-attachments/assets/bf5416a2-f9e7-4f24-9198-4ae4b08b2888" />
+
+<img width="1678" height="510" alt="image" src="https://github.com/user-attachments/assets/2f522243-d8b0-4ad2-93f4-9f373ea78081" />
+http://localhost:5000/ 
+http://localhost:5000/health
+http://localhost:5000/vote/Alice
+http://localhost:5000/vote/Alice
+http://localhost:5000/vote/Bob
+http://localhost:5000/results
+http://localhost:5000/reset
+http://localhost:5000/results
 
 images/app-running.png
 
