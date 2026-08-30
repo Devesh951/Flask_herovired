@@ -103,17 +103,20 @@ Only stable and tested code was merged into the main branch.
 ### Application Running
 
 Insert screenshot here:
+<img width="975" height="358" alt="image" src="https://github.com/user-attachments/assets/bf5416a2-f9e7-4f24-9198-4ae4b08b2888" />
 
 images/app-running.png
 
 ### GitHub Branches
 
 Insert screenshot here:
+<img width="1073" height="211" alt="image" src="https://github.com/user-attachments/assets/29437178-bd95-4229-ad20-c1a74650994c" />
 
 images/branches.png
 
 ### Git History
 
 Insert screenshot here:
+<img width="1491" height="370" alt="image" src="https://github.com/user-attachments/assets/0170c0fc-3f40-4b5d-b807-ca156474fcac" />
 
 images/history.png
